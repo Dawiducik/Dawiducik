@@ -1,5 +1,10 @@
-### Hi there 👋
-I'm David 😎
+# hey, i'm David 👋
+
+**software engineer** with several years of experience
+
+### 🛠️ toolbox
+
+`.NET` `React` `Linux` `K8S` `Azure` `Cloudflare` 
 
 <!--
 **Dawiducik/Dawiducik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
